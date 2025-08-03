@@ -1,0 +1,21 @@
+service: "app/service.py:svc"
+description: "Customer risk prediction service"
+
+labels:
+  owner: ml-team
+  project: customer-risk
+
+include:
+  - "app/"
+
+python:
+  packages:
+    - scikit-learn
+    - numpy
+    - pydantic
+    - mlflow          # only needed if loading from MLflow at runtime
+
+docker:
+  python_version: "3.11"
+  system_packages:
+    - curl
