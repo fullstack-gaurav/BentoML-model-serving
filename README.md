@@ -8,7 +8,7 @@ Customer model prediction service built with BentoML, MLflow, and Docker Compose
 ## 🏗️ Architecture
 
 ```
-DE Service
+Orchestration Service
     │  async POST { age, income }
     ▼
 BentoML API Server (:3000)
@@ -19,5 +19,5 @@ BentoML API Server (:3000)
                               ▼
                         Prediction + risk_level
                               │
-                        back to DE Service ✅
+                        back to orchestration Service ✅
 ```

@@ -50,8 +50,8 @@ services:
       timeout: 10s
       retries: 3
 
-  # ── DE Service (calls prediction service) ───────────────────────
-  de-service:
+  # ── Orchestration Service (calls prediction service) ───────────────────────
+  orchestration-service:
     build:
       context: ./de-service
     ports:
